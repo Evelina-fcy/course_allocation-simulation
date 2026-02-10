@@ -1,0 +1,28 @@
+# Course Allocation System Simulation
+
+This project is a Python-based simulation of a university course allocation system.
+The goal is to explore how different allocation mechanisms affect overall student satisfaction.
+
+## Motivation
+I built this project to apply computational thinking to a real-world problem I personally experienced:
+students struggling to get the classes they need.
+
+Rather than assuming existing systems were optimal, I wanted to test this myself by modeling the process
+and evaluating outcomes using my own simulations.
+
+## What I Did
+- Designed a simplified course allocation model
+- Simulated student preferences and constraints
+- Implemented algorithms to maximize overall satisfaction
+- Visualized satisfaction distribution across students
+
+## Tools & Skills
+- Python
+- NumPy, Pandas
+- Matplotlib
+- Algorithmic modeling
+- Systems thinking
+
+## Key Takeaway
+Small changes in allocation logic can significantly improve collective outcomes.
+This project reflects my interest in building tools that make systems more fair and efficient.
